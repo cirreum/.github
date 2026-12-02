@@ -597,9 +597,7 @@ Every Cirreum repo, organized by folder. Each folder is a layer; within a layer,
 
 | Package | Description |
 | --------- | ------------- |
-| [Cirreum.Communications.Email.Azure](https://github.com/cirreum/Cirreum.Communications.Email.Azure) | Azure Communication Services email. |
 | [Cirreum.Communications.Email.SendGrid](https://github.com/cirreum/Cirreum.Communications.Email.SendGrid) | Twilio SendGrid email. |
-| [Cirreum.Communications.Sms.Azure](https://github.com/cirreum/Cirreum.Communications.Sms.Azure) | Azure Communication Services SMS. |
 | [Cirreum.Communications.Sms.Twilio](https://github.com/cirreum/Cirreum.Communications.Sms.Twilio) | Twilio SMS. |
 
 **Other implementations**

@@ -87,9 +87,7 @@ Provider implementations and host-specific services.
 - `Cirreum.Identity.EntraExternalId` — Microsoft Entra External ID provisioning
 
 ### Communications / Messaging / Persistence / Storage / Secrets implementations
-- `Cirreum.Communications.Email.Azure`
 - `Cirreum.Communications.Email.SendGrid`
-- `Cirreum.Communications.Sms.Azure`
 - `Cirreum.Communications.Sms.Twilio`
 - `Cirreum.Messaging.Azure` — Azure Service Bus
 - `Cirreum.Persistence.Azure` — Azure Cosmos DB
