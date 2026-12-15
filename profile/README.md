@@ -18,7 +18,7 @@
 
 ---
 
-## Build .NET applications once — run them across API, Blazor, and serverless hosts
+## Build .NET applications once — run them across API, Blazor, and console hosts
 
 Cirreum is an opinionated application framework for modern .NET systems.
 
@@ -26,8 +26,7 @@ It helps you define your domain models, operations, validation, authorization, a
 
 - ASP.NET Core APIs
 - Blazor WebAssembly applications
-- Azure Functions
-- background jobs and worker processes
+- console applications: background workers, scheduled jobs, and command-line tools
 
 Cirreum is designed for applications where the same business logic needs to run consistently across multiple hosts without duplicating infrastructure code.
 
@@ -35,7 +34,7 @@ Cirreum is designed for applications where the same business logic needs to run 
 
 ## Why Cirreum exists
 
-Modern .NET applications often spread the same logic across controllers, services, UI clients, background workers, and serverless functions.
+Modern .NET applications often spread the same logic across controllers, services, UI clients, background workers, and command-line tools.
 
 That usually leads to duplicated authorization checks, inconsistent validation, exception-heavy control flow, and different error handling in each runtime.
 
@@ -129,9 +128,9 @@ It is especially useful when you are building:
 - systems with multiple identity providers
 - applications with app-managed roles and authorization rules
 - modular platforms made from many NuGet packages
-- serverless or background-processing workflows that reuse the same business logic as the API
+- background workers, scheduled jobs, and command-line tools that reuse the same business logic as the API
 
-Cirreum is not trying to replace ASP.NET Core, Blazor, Azure Functions, or the .NET host model.
+Cirreum is not trying to replace ASP.NET Core, Blazor, or the .NET host model.
 
 It sits on top of them and gives your application a consistent domain-first execution model.
 
@@ -172,8 +171,7 @@ The same operation can be consumed from different hosts:
 
 - ASP.NET Core maps `Result<T>` to HTTP responses
 - Blazor WASM can dispatch operations in-process
-- Azure Functions can reuse the same handlers and result semantics
-- background workers can execute the same domain workflows
+- console applications run the same handlers as a background worker, a run-once job, or a command-line verb
 
 ### Explicit success and failure
 
