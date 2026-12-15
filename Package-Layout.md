@@ -27,7 +27,7 @@ Dependency-free — usable by any application or consumer, not just Cirreum.
 
 ## Common
 
-Framework-neutral abstractions — dependency-light, usable in any ASP.NET host with or without the rest of Cirreum. Unless noted, assumed Server/Serverless.
+Framework-neutral abstractions — dependency-light, usable in any ASP.NET host with or without the rest of Cirreum. Unless noted, assumed Server/Console.
 
 - `Cirreum.Contracts` — cross-host primitives: Conductor (CQRS), caching, state, presence, profile enrichment, remote services, file system, invocation, and the authorization vocabulary + contracts
 - `Cirreum.Coordination` — atomic coordination primitives (replay guards, request throttles) shared across provider tracks
@@ -50,7 +50,7 @@ Framework-neutral abstractions — dependency-light, usable in any ASP.NET host 
 
 ## Core
 
-The framework spine plus the provider abstraction cores. Cross-host (browser, server, serverless).
+The framework spine plus the provider abstraction cores. Cross-host (browser, server, console).
 
 ### Main track
 - `Cirreum.Domain` — cross-host spine implementations: Conductor dispatcher/publisher, caching, state, presence, profile enrichment, remote services, and the authorization-pillar implementations
@@ -71,7 +71,7 @@ Provider implementations and host-specific services.
 ### Host services (main track)
 - `Cirreum.Services.Server` — ASP.NET Core host services: Result-to-HTTP, ProblemDetails, the HTTP→`IInvocationContext` bridge, plus code-first SignalR and WebSocket invocation sources
 - `Cirreum.Services.Wasm` — Blazor WASM host services
-- `Cirreum.Services.Serverless` — Azure Functions host services
+- `Cirreum.Services.Console` — console host services: host invocation, user state, clock and file system, with no ASP.NET Core dependency
 
 ### Authentication providers
 - `Cirreum.Authentication.ApiKey`
@@ -112,7 +112,7 @@ Host wiring and provider runtime cores.
 ### Main track
 - `Cirreum.Runtime.Server`
 - `Cirreum.Runtime.Wasm`
-- `Cirreum.Runtime.Serverless`
+- `Cirreum.Runtime.Console`
 
 ### Provider track (runtime cores)
 - `Cirreum.Runtime.AuthenticationProvider`

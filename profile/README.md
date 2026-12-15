@@ -111,7 +111,7 @@ Because the shape never varies and the domain never reaches into infrastructure,
 - **Railway-Oriented Programming** with `Result` and `Result<T>`
 - **Automatic validation and authorization** through pipeline intercepts
 - **Consistent HTTP response mapping** for ASP.NET Core APIs
-- **Runtime-specific integration packages** for Server, WASM, and Serverless hosts
+- **Runtime-specific integration packages** for Server, WASM, and Console hosts
 - **Provider-based infrastructure** for authorization, identity, persistence, storage, messaging, secrets, email, and SMS
 - **Unified invocation across transports** — the same Conductor handlers run uniformly from HTTP requests, SignalR Hub methods, and raw WebSocket frames; per-message `IUserState` is consistent across all three
 - **Clean domain separation** between public models, application operations, handlers, and persistence entities
@@ -297,7 +297,7 @@ Cirreum is split into small packages so applications can take only what they nee
 | `Cirreum.Kernel` / `Cirreum.Contracts` / `Cirreum.Domain` | Foundation — contracts, the Conductor pipeline, and cross-host implementations (pulled in transitively) |
 | `Cirreum.Runtime.Server` | ASP.NET Core host integration |
 | `Cirreum.Runtime.Wasm` | Blazor WebAssembly integration |
-| `Cirreum.Runtime.Serverless` | Azure Functions integration |
+| `Cirreum.Runtime.Console` | Console integration — run until stopped, run once, or map command-line verbs to operations |
 
 ### Common provider families
 
@@ -619,7 +619,7 @@ Every Cirreum repo, organized by folder. Each folder is a layer; within a layer,
 | --------- | ------------- |
 | [Cirreum.Services.Server](https://github.com/cirreum/Cirreum.Services.Server) | ASP.NET Core host services — Result-to-HTTP, ProblemDetails, the HTTP→`IInvocationContext` bridge, and code-first SignalR + WebSocket invocation sources. |
 | [Cirreum.Services.Wasm](https://github.com/cirreum/Cirreum.Services.Wasm) | Blazor WASM host services. |
-| [Cirreum.Services.Serverless](https://github.com/cirreum/Cirreum.Services.Serverless) | Azure Functions host services. |
+| [Cirreum.Services.Console](https://github.com/cirreum/Cirreum.Services.Console) | Console host services. |
 
 ### Runtime — main-track app entry points + provider runtime cores
 
@@ -627,7 +627,7 @@ Every Cirreum repo, organized by folder. Each folder is a layer; within a layer,
 | --------- | ------- | ------------- |
 | [Cirreum.Runtime.Server](https://github.com/cirreum/Cirreum.Runtime.Server) | main | App package for ASP.NET Core hosts. |
 | [Cirreum.Runtime.Wasm](https://github.com/cirreum/Cirreum.Runtime.Wasm) | main | App package for Blazor WASM hosts. |
-| [Cirreum.Runtime.Serverless](https://github.com/cirreum/Cirreum.Runtime.Serverless) | main | App package for Azure Functions hosts. |
+| [Cirreum.Runtime.Console](https://github.com/cirreum/Cirreum.Runtime.Console) | main | App package for console hosts. |
 | [Cirreum.Runtime.AuthenticationProvider](https://github.com/cirreum/Cirreum.Runtime.AuthenticationProvider) | Authentication (runtime core) | Runtime-side core for the Authentication provider track. |
 | [Cirreum.Runtime.IdentityProvider](https://github.com/cirreum/Cirreum.Runtime.IdentityProvider) | Identity (runtime core) | Runtime-side core for the identity provider track. |
 | [Cirreum.Runtime.SecretsProvider](https://github.com/cirreum/Cirreum.Runtime.SecretsProvider) | Secrets (runtime core) | Runtime-side core for the secrets provider track. |
